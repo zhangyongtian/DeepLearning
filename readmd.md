@@ -91,7 +91,7 @@ conda clean -a
 conda env export -n dl > environment.yml
 ```
 
-从 yml 创建环境：
+从 yml 创建环境： 
 
 ```powershell
 conda env create -f environment.yml
